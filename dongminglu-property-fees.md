@@ -1,6 +1,6 @@
 # 东明路街道住宅小区物业费、建筑面积及物业公司调查
 
-更新时间：2026-12-21
+更新时间：2026-12-23
 
 ## 一、口径
 
@@ -13,11 +13,11 @@
 
 ## 二、逐小区明细
 
-覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，10条有现任物业公司的官方核查信息。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
+覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，12条有现任物业公司的官方核查信息。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
 
 | 序号 | 居民区 | 小区/门牌（历史清单） | 参考物业费 | 建筑面积及口径 | 2024年物业公司 | 现任公司核查 | 费率/补充面积来源 |
 |---:|---|---|---|---|---|---|---|
-| 1 | 凌一 | 凌云公寓 | 1.00 | 46472 G | 向为物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210008735/) |
+| 1 | 凌一 | 凌云公寓 | 1.00 | 46472 G | 向为物业 | 上海向为物业管理有限公司（2026-12-23，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3NjEw)，灵岩南路801弄） | [1](https://www.fang.com/xiaoqu/sh-1210008735/) |
 | 2 | 凌一 | 上浦路505、565弄 | 0.60–0.80（505弄） | — | 三杨物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00116900.html)、[2](https://mfang.58.com/sh/xinfang/xq103004581/xiangqing/) |
 | 3 | 凌二 | 上浦路480弄 | — | — | 三杨物业 | 待核实 | [1](https://www.pudong.gov.cn/zwgk/azt_zdxmxx/2024/121/326444/2e31203ee9724628a561fa30cbc01dd7.pdf#page=25) |
 | 4 | 凌二 | 上浦路510、606弄 | 0.60 | — | 三杨物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00115976.html) |
@@ -48,7 +48,7 @@
 | 29 | 凌十一 | 上浦路276弄 | 0.40 | — | 三杨物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00114674.html) |
 | 30 | 凌十二 | 上浦路36弄 | 0.60–0.80 | 60900.36 R | 仁信物业 | 待核实 | [1](https://m.lianjia.com/news/sh/xiaoqu/5011000001723.html)、[2](https://www.pudong.gov.cn/zwgk/14537.gkml_ywl_fcwy/2023/150/310849.html)、[3](https://mfang.58.com/sh/xinfang/xq100045626/xiangqing/) |
 | 31 | 凌十三 | 上浦路69弄 | 0.40–0.80 | 50026.76 R | 三杨物业 | 待核实 | [1](https://www.pudong.gov.cn/zwgk/14537.gkml_ywl_fcwy/2023/150/310849.html)、[2](https://m.lianjia.com/news/sh/xiaoqu/5011000004008.html)、[3](https://www.pudong.gov.cn/zwgk/14537.gkml_ywl_fcwy/2023/158/311152.html) |
-| 32 | 凌十四 | 上浦路165弄 | 0.80 | — | 三杨物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00115986.html) |
+| 32 | 凌十四 | 上浦路165弄 | 0.80 | — | 三杨物业 | 上海三杨物业公司（2026-12-23，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0Njc1)） | [1](https://www.taiwu.com/xiaoqu/E00115986.html) |
 | 33 | 凌十五 | 上浦路201弄A | 0.60（整弄） | — | 三杨物业 | 待核实 | [1](https://mfang.58.com/sh/xinfang/xq100376281/) |
 | 34 | 凌十五 | 上浦路201弄B | 0.60（整弄） | — | 汇人物业 | 待核实 | [1](https://mfang.58.com/sh/xinfang/xq100376281/) |
 | 35 | 凌十六 | 凌兆佳苑 | 0.75–0.90 | 21116 G | 隆江物业 | 宏赞环境（房管网） | [1](https://www.taiwu.com/xiaoqu/E00114729.html) |
