@@ -13,7 +13,7 @@
 
 ## 二、逐小区明细
 
-覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，24条有现任物业公司的官方核查信息。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
+覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，34条有现任物业公司的官方核查信息。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
 
 | 序号 | 居民区 | 小区/门牌（历史清单） | 参考物业费 | 建筑面积及口径 | 2024年物业公司 | 现任公司核查 | 费率/补充面积来源 |
 |---:|---|---|---|---|---|---|---|
@@ -76,20 +76,20 @@
 | 57 | 新一 | 环林东路879弄（杉林新月A） | 0.80；1.30–1.50（合并报价） | 116303 G | 向为物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210076026/) |
 | 58 | 新二 | 环林东路799弄（杉林新月B） | 0.80；1.30–1.50（合并报价） | 127918 G | 临客嘉物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210076026/) |
 | 59 | 新三 | 环林东路875弄（杉林新月C） | 0.80；1.30–1.50（合并报价） | 131688 G | 向为物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210076026/) |
-| 60 | 盛源 | 盛源公寓 | 0.50–0.80；0.65 | 66226 G | 向为物业 | 待核实 | [1](https://m.99hdf.com/xiaoqu/bj-6581307671993909512.html)、[2](https://mfang.58.com/sh/xinfang/xq100047628/) |
-| 61 | 盛源 | 美林别墅 | 13.00 | 35732.35 P | 悦华物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210073480/) |
-| 62 | 永泰 | 永泰花苑 | 1.10 | 267694 G | 临客嘉物业 | 待核实 | [1](https://mfang.58.com/sh/xinfang/xq100044384/xiangqing/) |
+| 60 | 盛源 | 盛源公寓 | 0.50–0.80；0.65 | 66226 G | 向为物业 | 上海向为物业管理有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3OTY5)，永泰路1299弄） | [1](https://m.99hdf.com/xiaoqu/bj-6581307671993909512.html)、[2](https://mfang.58.com/sh/xinfang/xq100047628/) |
+| 61 | 盛源 | 美林别墅 | 13.00 | 35732.35 P | 悦华物业 | 上海悦华物业管理有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjQzODEz)，环林东路491弄） | [1](https://www.fang.com/xiaoqu/sh-1210073480/) |
+| 62 | 永泰 | 永泰花苑 | 1.10 | 267694 G | 临客嘉物业 | 临客嘉物业经营管理（上海）有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjQzNTY4)，永泰路630弄） | [1](https://mfang.58.com/sh/xinfang/xq100044384/xiangqing/) |
 | 63 | 永泰 | 意凯家园（意凯家苑） | 0.50–1.30 | 18492 G（8–13号） | 恩号物业 | 待核实 | [1](https://news.lianjia.com/sh/xiaoqu/5011000011981.html) |
-| 64 | 金禾 | 金禾新苑 | 0.50/0.85/1.20 | 130893 G | 民盈城投物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210612278/)、[2](https://www.taiwu.com/xiaoqu/E00115256.html) |
-| 65 | 金橘 | 金橘新苑 | 1.25（南北区） | 228341 G | 北京和鸿 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00115090.html)、[2](https://www.taiwu.com/xiaoqu/E00116759.html)、[3](https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2025/120/340455.html) |
-| 66 | 樱桃苑 | 樱桃苑（中房樱桃苑） | 2.10–2.20；2.50 | 154855 G | 申能物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210139222/)、[2](https://www.taiwu.com/xiaoqu/E00115268.html) |
-| 67 | 金谊河畔 | 金谊河畔 | 1.66–2.75 | 344564 G | 万科物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210208862/)、[2](https://m.99hdf.com/xiaoqu/bj-6581307052763644174.html?from=share)、[3](https://mfang.58.com/sh/xinfang/xq100041497/) |
-| 68 | 金色雅筑 | 金色雅筑 | 2.80 | 96653 G | 万科物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210430542/)、[2](https://mfang.58.com/sh/xinfang/xq100029938/huxingtu/) |
+| 64 | 金禾 | 金禾新苑 | 0.50/0.85/1.20 | 130893 G | 民盈城投物业 | 上海民盈城投物业管理有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI1MzEz)，环林东路271弄） | [1](https://www.fang.com/xiaoqu/sh-1210612278/)、[2](https://www.taiwu.com/xiaoqu/E00115256.html) |
+| 65 | 金橘 | 金橘新苑 | 1.25（南北区） | 228341 G | 北京和鸿 | 北京和泓物业服务有限公司上海分公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI2MDEx)，尚博路799/650弄） | [1](https://www.taiwu.com/xiaoqu/E00115090.html)、[2](https://www.taiwu.com/xiaoqu/E00116759.html)、[3](https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2025/120/340455.html) |
+| 66 | 樱桃苑 | 樱桃苑（中房樱桃苑） | 2.10–2.20；2.50 | 154855 G | 申能物业 | 上海申能物业管理有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI4MTE4)，环林东路270弄） | [1](https://www.fang.com/xiaoqu/sh-1210139222/)、[2](https://www.taiwu.com/xiaoqu/E00115268.html) |
+| 67 | 金谊河畔 | 金谊河畔 | 1.66–2.75 | 344564 G | 万科物业 | 上海万科物业服务有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI2MDgz)，永泰路595弄） | [1](https://www.fang.com/xiaoqu/sh-1210208862/)、[2](https://m.99hdf.com/xiaoqu/bj-6581307052763644174.html?from=share)、[3](https://mfang.58.com/sh/xinfang/xq100041497/) |
+| 68 | 金色雅筑 | 金色雅筑 | 2.80 | 96653 G | 万科物业 | 上海万科物业服务有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI2MTA5)，三林路1300弄） | [1](https://www.fang.com/xiaoqu/sh-1210430542/)、[2](https://mfang.58.com/sh/xinfang/xq100029938/huxingtu/) |
 | 69 | 湾流域 | 湾流域一期 | 2.60–2.80 | — | 金地物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00115321.html)、[2](https://mfang.58.com/sh/xinfang/xq100506943/fangjia/) |
 | 70 | 湾流域 | 湾流域二期 | 2.80 | — | 金地物业 | 待核实 | [1](https://mfang.58.com/sh/xinfang/xq100699450/huxingtu/) |
 | 71 | 湾流域 | 湾流域三期 | 2.80（别墅）/3.20 | — | 新希望物业 | 待核实 | [1](https://mfang.58.com/sh/xinfang/xq100506954/)、[2](https://www.taiwu.com/xiaoqu/E00118112.html) |
-| 72 | 尚桂苑 | 尚桂苑 | 1.00/1.70 | — | 三杨物业 | 待核实 | [1](https://www.fang.com/xiaoqu/sh-1210190036/)、[2](https://shanghai.anjuke.com/prop/view/S3048613153759244) |
-| 73 | 尚桂苑 | 兰庭苑（上南兰庭苑） | 1.50 | 40787 G | 隆江物业 | 待核实 | [1](https://www.taiwu.com/xiaoqu/E00114705.html)、[2](https://mfang.58.com/sh/xinfang/xq100059968/huxingtu/) |
+| 72 | 尚桂苑 | 尚桂苑 | 1.00/1.70 | — | 三杨物业 | 上海万科物业服务有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MjEwNTA5MTIwMjM4NTA0NA==)，尚博路129弄、189弄） | [1](https://www.fang.com/xiaoqu/sh-1210190036/)、[2](https://shanghai.anjuke.com/prop/view/S3048613153759244) |
+| 73 | 尚桂苑 | 兰庭苑（上南兰庭苑） | 1.50 | 40787 G | 隆江物业 | 上海隆江物业管理有限公司（2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3NTQ4)，上南路4185弄35号） | [1](https://www.taiwu.com/xiaoqu/E00114705.html)、[2](https://mfang.58.com/sh/xinfang/xq100059968/huxingtu/) |
 
 ## 三、面积与物业费冲突及注意事项
 
