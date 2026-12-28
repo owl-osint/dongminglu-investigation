@@ -1,6 +1,6 @@
 # 东明路街道住宅小区物业费、建筑面积及物业公司调查
 
-更新时间：2026-12-24
+更新时间：2026-12-28
 
 ## 一、口径
 
@@ -8,12 +8,12 @@
 - 基础名册为《东明路街道党建引领住宅小区物业治理工作方案》（浦东明委〔2024〕17号）第25–28页的73条管理记录，物业公司为该文件2024年所列简称。2026年街道党工委披露39个居民区、72个住宅小区；两种口径差1，原因未核实，不能认为73条均是现存独立小区。
 - 物业费单位：元/平方米/月。来自公开房产平台，存在历史价格、不同房型、不同门牌或分区合并报价，**并非现行合同费率**。不能用低值推断全小区目前都按该值收费。
 - 面积单位：平方米。G＝2022年雨污混接改造清单所列建筑面积；R＝政府屋面修缮项目建筑面积（可能只涉及部分房屋及附属用房）；O＝其他官方公开面积；P＝房产平台小区建筑面积，未经合同复核。空缺“—”表示未获得可靠的对应数据。不要将项目面积直接当作住宅计费面积。
-- 2026年现任物业企业仅填写已有官方在管项目核查结果，未确认不以历史公司或房产网站公司直接替代。宏赞环境详见[公司专项调查](property-companies/hongzan-property.md)。
+- 2026年现任物业企业以962121官方在管项目核查结果为准，未确认不以历史公司或房产网站公司直接替代；其中第14、21、40、43条为2026-12-28复核后依据登记项目名称、地址范围及排除法推定，推定依据与未决事项见各行核查来源，不等同于登记项目与原表门牌逐字对应。宏赞环境详见[公司专项调查](property-companies/hongzan-property.md)。
 - 本表为重新整理的初步核查版本。此前12月18日统计曾记录73条中69条有费率，未能恢复其完整逐行底表；以下按本次重新获得的可溯源信息整理，口径可能不同。
 
 ## 二、逐小区明细
 
-覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，73条均已按962121住宅小区详情核对。69条可确认现任物业公司，4条因门牌、分区或在管范围不能完整对应而列为待核实。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
+覆盖情况：73条历史管理记录，69条有参考物业费，42条有建筑面积或工程面积，73条有2024年物业公司，73条均已按962121住宅小区详情核对。73条均已填写现任物业公司，其中69条为962121登记项目直接对应，4条（第14、21、40、43条）为2026-12-28复核推定（见各行说明）。分区共用费率也计入有报价记录；面积与费率均未全面核实至现行合同。
 
 | 序号 | 居民区 | 小区/门牌（历史清单） | 参考物业费 | 建筑面积及口径 | 2024年物业公司 | 物业公司 | 核查来源 | 费率/补充面积来源 |
 |---:|---|---|---|---|---|---|---|---|
@@ -30,14 +30,14 @@
 | 11 | 凌五 | 凌兆路586弄A | 0.60–0.80（整弄） | — | 三杨物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0ODMz)，凌兆路586弄A，1–26号 | [1](https://www.taiwu.com/xiaoqu/E00115748.html)、[2](https://mfang.58.com/sh/xinfang/xq100056739/) |
 | 12 | 凌五 | 凌兆路586弄B | 0.60–0.80（整弄） | — | 临客嘉物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjI5NTY1)，凌兆路586弄B，31–70号 | [1](https://www.taiwu.com/xiaoqu/E00115748.html)、[2](https://mfang.58.com/sh/xinfang/xq100056739/) |
 | 13 | 凌六 | 凌兆路500弄 | 0.60 | — | 临客嘉物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjI2NzQ2)，凌兆路500弄 | [1](https://www.taiwu.com/xiaoqu/E00116778.html) |
-| 14 | 凌六 | 凌兆路530弄A | 0.60–0.80（整弄） | — | 临客嘉物业 | 待核实 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3OTA1)，官方项目名为“凌兆路530弄小区”，地址为凌兆路530弄10号，登记物业为临客嘉物业经营管理（上海）有限公司，未注明A区 | [1](https://news.lianjia.com/sh/xiaoqu/5011000001719.html) |
+| 14 | 凌六 | 凌兆路530弄A | 0.60–0.80（整弄） | — | 临客嘉物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24核查、2026-12-28复核，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3OTA1)，官方项目名为“凌兆路530弄小区”，地址为凌兆路530弄10号，登记物业为临客嘉物业经营管理（上海）有限公司，未注明A区；962121以“凌兆路530弄”检索仅有该项目与“凌兆路530弄B”（35–78号，同为临客嘉），以“凌兆路530弄A”检索无项目，10号在B区号段之前且与2024年A区物业一致，推定该项目即A区；A区确切号段登记未载，仍待核实 | [1](https://news.lianjia.com/sh/xiaoqu/5011000001719.html) |
 | 15 | 凌六 | 凌兆路530弄B | 0.60–0.80（整弄） | — | 三杨物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjE4MzA4)，凌兆路530弄B，35–78号 | [1](https://news.lianjia.com/sh/xiaoqu/5011000001719.html) |
 | 16 | 凌六 | 三林路519弄（玉兰苑） | 0.80 | 42243 G | 三杨物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3NjQx)，玉兰苑小区，三林路519弄 | [1](https://mfang.58.com/sh/xinfang/xq100116902/) |
 | 17 | 凌七 | 凌兆路334弄 | 0.30（合并报价） | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjI5NTUz)，凌兆路334弄 | [1](https://sh.58.com/zufang/89741086247772x.shtml) |
 | 18 | 凌七 | 凌兆路396弄 | 0.30（合并报价）/0.60 | 68000 P（范围待核） | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjI5NTU3)，凌兆路396弄 | [1](https://www.taiwu.com/xiaoqu/E00115964.html)、[2](https://sh.58.com/zufang/89741086247772x.shtml)、[3](https://sh.5i5j.com/leased/90074838.html) |
 | 19 | 凌七 | 凌兆路428弄 | 0.30–0.81 | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjIzOTEy)，凌兆路428弄 | [1](https://news.lianjia.com/sh/xiaoqu/5011000001892.html) |
 | 20 | 凌七 | 馨乐苑（馨乐园） | 0.80 | — | 恩号物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI1MDY2)，官方项目名：馨乐园 | [1](https://www.fang.com/xiaoqu/sh-1210707060/) |
-| 21 | 凌七 | 三林路359号（按原文） | — | — | 三杨物业 | 待核实 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0MzMx)，962121 小区详情及本行所引物业管理招标公告均写作“三林路359弄”，历史清单为359号，门牌对应关系待核，官网所列项目：上海宏赞环境科技有限公司 | [1](https://962121.fgj.sh.gov.cn/wyweb/web/front/common/greedetail.jsp?download=1&id=A000000000000000&infoid=241206602576&thrid=A000B004C0010000&twoid=A000B00400000000) |
+| 21 | 凌七 | 三林路359号（按原文） | — | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24核查、2026-12-28复核，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0MzMx)，962121 小区详情及本行所引物业管理招标公告均写作“三林路359弄”，历史清单为359号；962121以“三林路359号”检索无项目、以“三林路359弄”检索仅有该项目，推定原表“359号”为“359弄”之误记，现任物业为上海宏赞环境科技有限公司；另有“馨乐园”登记项目与三林路359弄地址重叠且物业相同，两者管理范围划分及招标公告附件中的确切范围、中标主体仍待核实 | [1](https://962121.fgj.sh.gov.cn/wyweb/web/front/common/greedetail.jsp?download=1&id=A000000000000000&infoid=241206602576&thrid=A000B004C0010000&twoid=A000B00400000000) |
 | 22 | 凌七 | 丁香苑 | 0.50 | 40180 G | 号众物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI1MTM0)，灵岩南路1180弄 | [1](https://www.taiwu.com/xiaoqu/E00115749.html)、[2](https://mfang.58.com/sh/xinfang/xq100063995/zhoubian/) |
 | 23 | 凌八 | 凌兆路379弄 | 0.60–0.80 | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjIzOTA4)，项目名“凌兆路379,405弄”，地址凌兆路379弄 | [1](https://m.lianjia.com/news/sh/xiaoqu/5011000001729.html) |
 | 24 | 凌八 | 凌兆路405弄 | 0.80（合并报价） | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwODE0MjEwNjIxMTAz)，凌兆路405弄1–24号 | [1](https://mfang.58.com/sh/xinfang/xq100661801/) |
@@ -56,10 +56,10 @@
 | 37 | 凌十六 | 上浦路355弄 | 0.80 | — | 三杨物业 | 上海宏赞环境科技有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0MzAz)，上浦路355弄 | [1](https://www.taiwu.com/xiaoqu/E00116769.html) |
 | 38 | 金一 | 凌兆路711弄（凌兆人家） | 0.80 | — | 隆江物业 | 上海轻工物业管理有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI1MDkw)，凌兆路711弄 | [1](https://www.taiwu.com/xiaoqu/E00116849.html) |
 | 39 | 金一 | 凌兆路726弄 | 0.30–0.80 | 22427.25 R | 三杨物业 | 上海轻工物业管理有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0ODY0)，凌兆路726弄 | [1](https://news.lianjia.com/sh/xiaoqu/5011000002990.html)、[2](https://www.pudong.gov.cn/zwgk/14541.gkml_ywl_cxjsgl/2025/120/340458.html) |
-| 40 | 金光 | 上南路4265弄（金光小区） | 0.35–0.80 | 100000 P（待核） | 上钢物业 | 待核实 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzI0MjAzNTU4OTQ0)，官网项目限定上南路4265弄104–119、129–135、47–58、87–92号，整弄在管范围待核，官网所列项目：上海振南物业有限公司 | [1](https://zu.fang.com/sh/chuzu/8_1018641834_1.htm)、[2](https://www.jia.com/zxq/shanghai/lp-18703/xqcs/) |
+| 40 | 金光 | 上南路4265弄（金光小区） | 0.35–0.80 | 100000 P（待核） | 上钢物业 | 上海振南物业有限公司 | 2026-12-24核查、2026-12-28复核，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzI0MjAzNTU4OTQ0)，官网“金光小区”项目地址为上南路4265弄47–58、87–92、104–119、129–135号及上南路4271弄1–3、5–21、24–46、59–86、93–103、120–128号，两组号段交错覆盖1–135号（仅4、22–23号未列），登记物业为上海振南物业有限公司；962121以“金光小区”检索仅有该项目，无上钢物业的另一登记项目，推定振南已接管金光小区整体，房产平台仍列上钢物业应为旧信息；未列号段归属及上钢变更为振南的时间、原因仍待核实 | [1](https://zu.fang.com/sh/chuzu/8_1018641834_1.htm)、[2](https://www.jia.com/zxq/shanghai/lp-18703/xqcs/) |
 | 41 | 金光 | 锦丽新苑 | 0.70 | 15980 G | 号众物业 | 临客嘉物业经营管理（上海）有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0OTMy)，上南路4191弄 | [1](https://mfang.58.com/sh/xinfang/xq100028336/huxingtu/) |
 | 42 | 三林苑 | 三林苑 | 0.43–0.55 | 184912 G | 新昌物业 | 新昌物业管理（深圳）有限公司上海分公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwMzI3ODcz)，三林路1466弄/永泰路1129弄 | [1](https://www.taiwu.com/xiaoqu/E00114034.html)、[2](https://www.fang.com/xiaoqu/sh-1210616542/)、[3](https://mfang.58.com/sh/xinfang/xq100699514/huxingtu/) |
-| 43 | 三林苑 | 衡辰三林苑（西） | 1.40–1.98（合并报价） | 40692 G | 安居物业 | 待核实 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI2MDM4)，官网“衡辰三林苑”仅列三林路1466弄107–118号，未注明西区，官网所列项目：上海安居物业有限公司浦东分公司 | [1](https://www.fang.com/xiaoqu/sh-1210136662/) |
+| 43 | 三林苑 | 衡辰三林苑（西） | 1.40–1.98（合并报价） | 40692 G | 安居物业 | 上海安居物业有限公司浦东分公司 | 2026-12-24核查、2026-12-28复核，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI2MDM4)，官网“衡辰三林苑”列三林路1466弄107–118号，未注明西区，登记物业为上海安居物业有限公司浦东分公司；962121以“衡辰三林苑”检索仅有该项目与“衡辰三林苑东区”（三林路1662弄176–184号，上海轻工物业），[2025年市城管执法局文件](https://cgzf.sh.gov.cn/cmsres/e2/e2b1eb1e96d74f03bec2773c941d833f/a9968d3c254bcc7d67795591aaa157a3.pdf)亦将衡辰三林苑（三林路1466弄107–118号）列于东明路街道、物业为上海安居物业有限公司浦东分公司，推定1466弄107–118号即西区；官方文件未明文标注“西区”，107–118号以外是否另有西区楼栋仍待核实 | [1](https://www.fang.com/xiaoqu/sh-1210136662/) |
 | 44 | 翠竹苑 | 翠竹苑 | 0.45–0.55 | 109954.3 O | 悦华物业 | 上海轻工物业管理有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0NDMx)，永泰路775弄 | [1](https://www.fang.com/xiaoqu/sh-1210523770/)、[2](https://www.taiwu.com/xiaoqu/E00114173.html)、[3](https://www.pudong.gov.cn/dcxxgs/20240605/780947/3c8b97d154424f519338d216de547cff.pdf#page=5) |
 | 45 | 安居苑 | 安居苑 | 0.45–0.70 | 124418 G | 安居物业 | 上海安居物业有限公司浦东分公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MTIwMzAyMTkwNjI0NTk3)，三林路1662弄33号底层 | [1](https://www.fang.com/xiaoqu/sh-1210421624/)、[2](https://www.taiwu.com/xiaoqu/E00116459.html) |
 | 46 | 安居苑 | 衡辰三林苑（东） | 1.40–1.98（合并报价） | 28509 G | 安居物业 | 上海轻工物业管理有限公司 | 2026-12-24，[962121 小区详情](https://962121.fgj.sh.gov.cn/wyweb/web/hmfmsweb/biz/sectinfo/propertySectDetails.do?sect_id=MjAwNDIwMTE5MDM1MTEyNw==)，衡辰三林苑东区，1662弄176号—184号 | [1](https://www.fang.com/xiaoqu/sh-1210136662/) |
@@ -98,7 +98,7 @@
 - 凌兆路521弄：官方同样列为2024年7月底调价计划；当前收费仍需合同核实。
 - 凌兆二村：2026年12月4日有[上浦路480、510、606弄联合选聘物业的招标公告转载](https://www.yfbzb.com/inviteBid/detail/20261204_653897403.html)，不能直接认为仍由2024年清单中的企业服务。
 - 凌兆路586弄：平台给整弄面积27,000㎡，A、B区单独面积不明，不在两行重复填入。上浦路201弄、凌兆路530弄同样需区分分区。
-- 馨乐园：2022年官方清单三林路359、429弄合计22,962㎡，但2024年另列三林路359号，未明晰管理边界，故不重复计入面积。
+- 馨乐园：2022年官方清单三林路359、429弄合计22,962㎡，但2024年另列三林路359号，未明晰管理边界，故不重复计入面积。2026-12-28复核推定“359号”为“三林路359弄”误记，该弄与馨乐园登记地址重叠、现任物业同为宏赞环境，第20、21条可能为同一自然小区的两个管理范围；这或与73条管理记录与72个住宅小区的口径差有关，但尚不能据此认定。
 - 金橘新苑：2022年清单228,341㎡，2025年修缮项目205,280.68㎡。
 - 金禾新苑：2022年清单130,893㎡，2024年修缮项目118,698㎡；房产网站987,000㎡明显冲突，不采用。
 - 品新苑：2024年修缮面积48,285㎡，58同城显示13,540㎡，采用官方修缮口径标记而非当作全小区计费面积。
